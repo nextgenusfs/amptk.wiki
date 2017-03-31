@@ -13,7 +13,8 @@ conda config --add channels bioconda
 ```
 ##### 3) Install modules and dependencies using conda
 ```
-conda install --yes biopython natsort numpy pandas matplotlib psutil biom-format r-base r-curl vsearch
+conda install --yes biopython natsort numpy pandas \
+      matplotlib psutil biom-format r-base r-curl vsearch
 ```
 ##### 4) Now install AMPtk via Git:
 ```
