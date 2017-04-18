@@ -18,7 +18,7 @@ conda install --yes biopython natsort numpy pandas \
 ```
 ##### 4) Now install AMPtk via Git:
 ```
-git://github.com/nextgenusfs/amptk.git
+git clone git://github.com/nextgenusfs/amptk.git
 ```
 ##### 5) Add AMPtk to path
 ```
