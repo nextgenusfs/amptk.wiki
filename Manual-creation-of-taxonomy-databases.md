@@ -26,7 +26,7 @@ RESFLD="."  # results will be written in the current directory
 Run the script for reformatting UNITE database and creating USEARCH/UTAX-compatible UBD databases:
 ```
 ## Full ITS region for USEARCH
-amptk-extract_region.py \
+amptk database \
   -i "$UNITE_FULL" \
   -o "$RESFLD"/ITS \
   --create_db usearch \
@@ -34,7 +34,7 @@ amptk-extract_region.py \
   --keep_all
 
 ## ITS UTAX 
-amptk-extract_region.py \
+amptk database \
   -i "$UNITEDB" \
   -o "$RESFLD"/ITS_UTAX \
   --create_db utax \
@@ -42,7 +42,7 @@ amptk-extract_region.py \
   --keep_all
 
 ## ITS1 UTAX
-amptk-extract_region.py \
+amptk database \
   -i "$UNITEDB" \
   -o "$RESFLD"/ITS1_UTAX \
   --create_db utax \
@@ -50,7 +50,7 @@ amptk-extract_region.py \
   --keep_all
 
 ## ITS2 UTAX
-amptk-extract_region.py \
+amptk database \
   -i "$UNITEDB" \
   -o "$RESFLD"/ITS2_UTAX \
   --create_db utax \
