@@ -31,7 +31,8 @@ amptk database \
   -o "$RESFLD"/ITS \
   --create_db usearch \
   -f ITS1-F -r ITS4 \
-  --keep_all
+  --keep_all \
+  --derep_fulllength
 
 ## ITS UTAX 
 amptk database \
@@ -39,7 +40,8 @@ amptk database \
   -o "$RESFLD"/ITS_UTAX \
   --create_db utax \
   -f ITS1-F -r ITS4 \
-  --keep_all
+  --keep_all \
+  --derep_fulllength
 
 ## ITS1 UTAX
 amptk database \
@@ -47,12 +49,14 @@ amptk database \
   -o "$RESFLD"/ITS1_UTAX \
   --create_db utax \
   -f ITS1-F -r ITS2 \
-  --keep_all
+  --keep_all \
+  --derep_fulllength
 
 ## ITS2 UTAX
 amptk database \
   -i "$UNITEDB" \
   -o "$RESFLD"/ITS2_UTAX \
   --create_db utax \
-  -f fITS7 -r ITS4
+  -f fITS7 -r ITS4 \
+  --derep_fulllength
 ```
