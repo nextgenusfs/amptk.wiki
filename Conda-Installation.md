@@ -16,15 +16,19 @@ conda config --add channels bioconda
 conda install --yes biopython natsort numpy pandas \
       matplotlib psutil biom-format r-base r-curl vsearch
 ```
-##### 4) Now install AMPtk via Git:
+##### 4) Install modules via pip
+```
+pip install -U edlib
+```
+##### 5) Now install AMPtk via Git:
 ```
 git clone git://github.com/nextgenusfs/amptk.git
 ```
-##### 5) Add AMPtk to path
+##### 6) Add AMPtk to path
 ```
 sudo ln -s /path/to/amptk/amptk /usr/local/bin/amptk
 ```
-##### 6) You will also need to install USEARCH9 - get it [here](http://www.drive5.com/usearch/download.html).  One way to make the program executable and move into your path:
+##### 7) You will also need to install USEARCH9 - get it [here](http://www.drive5.com/usearch/download.html).  One way to make the program executable and move into your path:
 ```
 #make executable
 sudo chmod +x /path/to/usearch9.2.64_i86osx32
@@ -33,7 +37,7 @@ sudo chmod +x /path/to/usearch9.2.64_i86osx32
 #create softlink to folder in $PATH
 sudo ln -s /path/to/usearch9.2.64_i86osx32 /usr/local/bin/usearch9
 ```
-##### 7) Test Installation
+##### 8) Test Installation
 Open terminal, navigate to the `test_data` folder of amptk.  If you installed on Mac with homebrew, it should be here: `/usr/local/opt/amptk/libexec/test_data`.
 
 ```
