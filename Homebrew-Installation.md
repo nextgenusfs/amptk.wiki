@@ -7,11 +7,8 @@ Then setup homebrew: type `brew doctor`, then type: `brew tap homebrew/science`
 
 ##### 2) Install some tools
 ```
-#install python via homebrew, if not already installed
-brew install python
-
 #use pip to install biopython, etc might require sudo
-pip install biopython natsort pandas numpy matplotlib
+pip install biopython natsort pandas numpy matplotlib edlib biom-format psutil
 ```
 
 ##### 3) Now install AMPtk via homebrew:
