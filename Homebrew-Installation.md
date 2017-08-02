@@ -1,6 +1,6 @@
 ##### 1) Install HomeBrew (copy and paste this into terminal):
 ```
-ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)”
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 
 Then setup homebrew: type `brew doctor`, then type: `brew tap homebrew/science`
@@ -45,4 +45,3 @@ amptk illumina -i illumina_test_data/
 #run clustering
 amptk cluster -i amptk.demux.fq -o miseq
 ```
-
