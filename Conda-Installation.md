@@ -4,7 +4,7 @@
 ```
 #install Miniconda Python
 wget https://repo.continuum.io/miniconda/Miniconda2-latest-MacOSX-x86_64.sh
-bash Miniconda3-latest-MacOSX-x86_64.sh
+bash Miniconda2-latest-MacOSX-x86_64.sh
 ```
 ##### 2) Setup conda 
 ```
